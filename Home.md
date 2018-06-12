@@ -1,5 +1,7 @@
 An introduction to what the scripts do and any notes I have about them
 
+
+
 # Kubernetes
 This installs a kubernetes single master cluster on Centos. It installs the latest version and dependencies. The only thing you need to still do after these scripts are run is the single add node kubernetes command.
 
