@@ -11,5 +11,11 @@ This partitions a drive or part thereof and creates or adds to and existing LVM.
 # change_centos_to_eth0
 So I got tired of Centos' new ipsl blah blah naming of interfaces. It broke most of my scripts that get things installed, so now I have a script to rename the interface to eth0!
 
+# git_change_push/pull
+A little script that checks if there were any git changes before running a push (or a pull). These are mainly for one-way traffic, so if your server always pulls then use the push, and if it always pulls, use the pull.
+
+# iptables_cloudflare_ips_update
+A little script that adds the latests IP's used by cloudflare in case you only want to allow access to your server from Cloudlfare
+
 # openvpn-install
 I got this script from someone else. However I just saved the file without any reference etc. Works beautifully. Sets up a openvpn server in minutes.
