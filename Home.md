@@ -18,4 +18,4 @@ A little script that checks if there were any git changes before running a push 
 A little script that adds the latests IP's used by cloudflare in case you only want to allow access to your server from Cloudlfare
 
 # openvpn-install
-I got this script from someone else. However I just saved the file without any reference etc. Works beautifully. Sets up a openvpn server in minutes.
+I got this script from someone else. (https://github.com/Nyr/openvpn-install). Works beautifully. Sets up a openvpn server in minutes.
