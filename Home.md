@@ -20,5 +20,9 @@ A little script that adds the latests IP's used by cloudflare in case you only w
 # openvpn-install
 I got this script from someone else. (https://github.com/Nyr/openvpn-install). Works beautifully. Sets up a openvpn server in minutes.
 
+# plex_update
+Just point a cron to this. Then edit the file which you will update in the script's variables. Now all you need to do whenever there is a plex update is to scp the download url and the cron will automatically update your plex server
+
 # Python -> wsadmin
 I have recently got started on Websphere WAS. Being in a DevOps role naturally I am using the API, ie, wsadmin. For this reason I have started adding scripts I write do some tasks that need to get done regularly. And of course I think the IBM official website is close to useless except as reference!
+
