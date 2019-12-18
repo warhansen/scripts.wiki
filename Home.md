@@ -8,8 +8,8 @@ This partitions a drive or part thereof and creates or adds to and existing LVM.
 
 # Media Server Folder
 - centos_emby_sonarr_jackett_transmission_install.sh
- Centos 7 install script for Emby, sonarr, jackett and transmission. Everything you need on your Centos 7 server to server media and auto-download series with Sonarr.
--Centos updates scripts
+Centos 7 install script for Emby, sonarr, jackett and transmission. Everything you need on your Centos 7 server to server media and auto-download series with Sonarr.
+- Centos updates scripts
 These are Centos scripts to update various softwares with newest versions.
 - update.sh
 This is a script to sequentially run all the updates via a cron instead of having 3 separate entries. The easiest way is to move the git "Media Server" folder to /root/updates and run them from there. They create files to compare later versions, so then all those files are neatly in a updates folder.
