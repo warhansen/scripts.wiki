@@ -11,8 +11,8 @@ This partitions a drive or part thereof and creates or adds to and existing LVM.
 Centos 7 install script for Emby, sonarr, jackett and transmission. Everything you need on your Centos 7 server to serve media and auto-download series with Sonarr.
 - Centos updates scripts: 
 These are Centos scripts to update various softwares with newest versions.
-- update.sh: 
-This is a script to sequentially run all the updates via a cron instead of having 3 separate entries. The easiest way is to move the git "Media Server" folder to /root/updates and run them from there. They create files to compare later versions, so then all those files are neatly in a updates folder.
+- updates.sh: 
+This is a script to sequentially run all the updates via a cron instead of having 3 separate entries. The easiest way is to move the git "Media Server" folder to /root/update and run them from there. They create files to compare later versions, so then all those files are neatly in a updates folder.
 
 # flatten_dir_and_rename.sh
 Copy this script to a folder. If run, it will copy all files in child directories to the current directory. If it comes across filenames that already exist it will prefix the filename with a number until it can copy the file without overwriting another file.
