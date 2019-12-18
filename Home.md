@@ -7,11 +7,11 @@ An introduction to what the scripts do and any notes I have about them
 This partitions a drive or part thereof and creates or adds to and existing LVM. The script assumes any unused space on a drive so if you want to only use a specific part partition the drive first, then run the script. This script uses dialog go or plain text depending on whether the server has internet, and whether the package is already installed. No more need to run all the lvdisplay or vgdisplay views to get details before adding to/creating a LVM.
 
 # Media Server Folder
-- centos_emby_sonarr_jackett_transmission_install.sh
+- centos_emby_sonarr_jackett_transmission_install.sh: 
 Centos 7 install script for Emby, sonarr, jackett and transmission. Everything you need on your Centos 7 server to server media and auto-download series with Sonarr.
-- Centos updates scripts
+- Centos updates scripts: 
 These are Centos scripts to update various softwares with newest versions.
-- update.sh
+- update.sh: 
 This is a script to sequentially run all the updates via a cron instead of having 3 separate entries. The easiest way is to move the git "Media Server" folder to /root/updates and run them from there. They create files to compare later versions, so then all those files are neatly in a updates folder.
 
 # flatten_dir_and_rename.sh
